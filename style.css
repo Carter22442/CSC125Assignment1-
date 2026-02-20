@@ -1,0 +1,99 @@
+body{
+    text-align: center;
+    color: darkslategray;
+    background-color: #fffdf5;
+}
+
+.linkDiv{
+    height: 40px;
+    width: 100%;
+    border: 0px red solid;
+    background-color: #e6e3da;
+    position: fixed;
+    margin-top: 0%;
+    align-content: center;
+    top: 0;
+    left: 0;
+    
+    
+}
+
+.linkTable
+{
+    border: 0px solid black;
+    margin: auto;
+    width: 80%;
+}
+
+a{
+    color : darkslategray;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+.contentTable{
+    table-layout: fixed;
+    margin: auto;
+    margin-top: 2%;
+    margin-bottom: 2%;
+    width: 60%;
+    border: 0px solid black;
+
+}
+
+td {
+  border: 0px solid black;
+  padding: 30px;
+}
+
+.linktd{
+    padding: initial;
+    width: 16.6666%
+}
+
+.nameDiv{
+    margin: auto;
+    margin-top: 10%;
+    margin-bottom: 10%;
+}
+
+#name{
+    font-size: 70px;
+    margin-bottom: 0px
+}
+
+.titleRow{
+    width: 40%;
+}
+
+
+
+.textRow{
+    width:60%;
+}
+
+.topDivider
+{
+    margin: auto;
+    color:red;
+    width: 60%;
+    height: 30px;
+    border-bottom: 1px solid black;
+    border-left: 2px solid black;
+    border-right: 2px solid black;
+}
+.bottomDivider
+{
+    margin: auto;
+    width: 60%;
+    height: 30px;
+    border-top: 1px solid black;
+    border-left: 2px solid black;
+    border-right: 2px solid black;
+}
+
+
+ul{
+    margin: 0;
+    padding: 0;
+}
