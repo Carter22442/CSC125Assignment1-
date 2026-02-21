@@ -1,6 +1,7 @@
 body{
     text-align: center;
     color: darkslategray;
+    background-color: gray;
     background-color: #fffdf5;
 }
 
@@ -14,8 +15,10 @@ body{
     align-content: center;
     top: 0;
     left: 0;
-    
-    
+}
+
+.contactHeader{
+    margin-top: 5%;
 }
 
 .linkTable
@@ -96,4 +99,40 @@ td {
 ul{
     margin: 0;
     padding: 0;
+}
+
+.contacth3{
+    width: 30%;
+    margin: auto;
+    font-display:fallback;
+}
+
+.formDiv{
+    margin: auto;
+    width: 50%;
+    align-content: center;
+
+
+}
+
+.inputClass{
+    margin: auto;
+    width: 30%;
+    min-width: 200px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    display: block;
+    text-align: center;
+    border: 4px solid black;
+    border-style:double;
+
+}
+
+.submitButton{
+    width: 100px;
+}
+
+#message{
+    padding-bottom: 60px;
+    width: 45%;
 }
