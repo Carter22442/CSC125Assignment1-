@@ -136,3 +136,11 @@ ul{
     padding-bottom: 60px;
     width: 45%;
 }
+
+.smallFont{
+    font-size: 0.93em;
+}
+
+#firstFontSize{
+    font-size: 20px;
+}
